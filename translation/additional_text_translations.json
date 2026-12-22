@@ -24,7 +24,7 @@
       "size": 14,
       "endian": "little"
     },
-    "korean": "2인조 침입 사건"
+    "korean": "2인조 침입사건"
   },
   {
     "source": {
@@ -60,7 +60,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "칼 든 살인 청부업자"
+    "korean": "칼 든 청부업자"
   },
   {
     "source": {
@@ -78,7 +78,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "요인 밀실 살인 사건"
+    "korean": "요인 밀실 살인"
   },
   {
     "source": {
@@ -285,7 +285,7 @@
       "size": 12,
       "endian": "little"
     },
-    "korean": "살아 있던 아버지"
+    "korean": "살아있던 아버지"
   },
   {
     "source": {
@@ -312,7 +312,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "밤의 피아노 소리"
+    "korean": "한밤의 피아노"
   },
   {
     "source": {
@@ -375,7 +375,7 @@
       "size": 14,
       "endian": "little"
     },
-    "korean": "걷는 시체를 봤다"
+    "korean": "걷는 시체 목격"
   },
   {
     "source": {
@@ -384,7 +384,7 @@
       "size": 14,
       "endian": "little"
     },
-    "korean": "호텔 직원의 죽음"
+    "korean": "호텔 직원 사망"
   },
   {
     "source": {
@@ -429,7 +429,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "동네 개도 덤볐다"
+    "korean": "동네 개도 습격"
   },
   {
     "source": {
@@ -438,7 +438,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "사람이 무는 사건"
+    "korean": "사람 무는 사건"
   },
   {
     "source": {
@@ -447,7 +447,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "개에게 습격당한 누나"
+    "korean": "누나 습격한 개"
   },
   {
     "source": {
@@ -456,7 +456,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "케네스가 개에게‥"
+    "korean": "케네스가 개에‥"
   },
   {
     "source": {
@@ -474,7 +474,7 @@
       "size": 14,
       "endian": "little"
     },
-    "korean": "에이지가 사라졌다"
+    "korean": "사라진 에이지"
   },
   {
     "source": {
@@ -510,7 +510,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "본부의 능력자 정보"
+    "korean": "본부 능력자정보"
   },
   {
     "source": {
@@ -519,7 +519,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "호텔에 온 아키스"
+    "korean": "아키스, 호텔에"
   },
   {
     "source": {
@@ -627,7 +627,7 @@
       "size": 16,
       "endian": "little"
     },
-    "korean": "개에게 습격당한 누나"
+    "korean": "누나 습격한 개"
   },
   {
     "source": {
@@ -6702,7 +6702,7 @@
       "size": 14,
       "endian": "little"
     },
-    "korean": "고시키자와 연구소"
+    "korean": "고시키자와연구소"
   },
   {
     "source": {

@@ -50,7 +50,10 @@ def build():
         if len(ko)>len(jp):raise ValueError(f'Translation overflow: {jp} -> {ko}')
     additional=json.loads((ROOT/'additional_text_translations.json').read_text('utf-8'))
     hangul=sorted({ch for s in [*tr.values(),*name_tr.values(),*additional.values(),*(v['korean'] for v in overrides.values())] for ch in s if '가'<=ch<='힣'})
-    codes={ch:0xa000+i for i,ch in enumerate(hangul)}
+    # Text is stored little-endian and the glossary list measures titles with strlen, so a code
+    # whose low byte is 00 ends the title early (issue #3: '나가오 아키라' -> '나'). Skip xx00.
+    codes={ch:0xa001+i+i//255 for i,ch in enumerate(hangul)}
+    assert all(c&255 for c in codes.values()) and max(codes.values())<0xcc00
     def encode(t,endian='little'):
         out=bytearray()
         for ch in t:
@@ -159,7 +162,7 @@ def build():
     from extra8_ui_patch import apply as apply_extra8_ui
     extra8_image_changes=apply_extra8_ui(source,rom,alloc,bdf)
     glyphs=bdf(ROOT/'폰트/Galmuri11-Condensed.bdf')
-    count=(4096+len(codes)+15)//16*16
+    count=(max(codes.values())-0x9000+1+15)//16*16
     height=count//16*2
     font=bytearray(struct.pack('<HH',16,height)+source[0x5e7f80:0x627f80]+b'\x11'*((count-4096)*64))
     for ch,c in codes.items():

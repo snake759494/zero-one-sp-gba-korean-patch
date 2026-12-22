@@ -1,6 +1,6 @@
 # 제로원 SP — GBA 한글패치
 
-일본판 **Zero One SP**의 비공식 한글패치 **v1.0.2 (2026-11-28)** 입니다. 외부 기계 번역 없이 직접 번역했습니다.
+일본판 **Zero One SP**의 비공식 한글패치 **v1.0.3 (2026-12-22)** 입니다. 외부 기계 번역 없이 직접 번역했습니다.
 
 [정식 패치 다운로드](https://github.com/snake759494/zero-one-sp-gba-korean-patch/releases/latest) · [빌드](docs/BUILD.md) · [기술 설명](docs/TECHNICAL.md) · [검증 범위](docs/VALIDATION.md) · [권리 안내](RIGHTS.md)
 
@@ -21,8 +21,8 @@ Get-FileHash -Algorithm SHA256 'Zero One SP (Korean).gba'
 | 구분 | 바이트 | SHA-256 |
 | --- | ---: | --- |
 | source | 16,777,216 | `662c5efba869d9d37585eb635d36d68e950f54296c7c569c36381379bee410ba` |
-| output | 33,554,432 | `d6bf6132157bba024de63db97cd51d375bff492672157def0c3aa71d84d9d44e` |
-| patch | 1,608,180 | `e995fa88edd5941dedda28db545d16e0c1b0f175c5fed1edbefc17fc12aed1fc` |
+| output | 33,554,432 | `87569c70fa57c64d61cfd650ce022952e6f2364775f5734fac27b55b7a20cb50` |
+| patch | 1,609,155 | `9239ebb228775067a65382d915f7284976d14f09ad504422299ece6ade02527b` |
 
 xdelta는 **`-0 -S none -D`**로 빠르게 생성했습니다. 릴리즈 첨부는 xdelta 하나이며 ROM·폰트·외부 실행파일·저장 파일은 포함하지 않습니다.
 

@@ -19,6 +19,8 @@ def prepare(source,base,encode):
             if p<start:continue
             assert jp in translations,(hex(base),jp)
             ko=names.get(jp,translations[jp]) if section==0 else translations[jp]
+            # The list window shows eight cells per title and strlen ends at a 00 byte (issue #3).
+            if section==0:assert len(ko)<=8 and 0 not in encode(ko),('glossary title',jp,ko)
             out+=block[last:p];newp=len(out);replacement=encode(ko)
             out+=replacement;last=p+e['size']
             edits.append((p,last,newp,len(out)))

@@ -32,7 +32,7 @@ def main():
         if 0xa000<=c<0xcc00:continue
         assert convert(a,c)==convert(b,c),hex(c);checked+=1
     glyphs=json.loads((ROOT/'glyph_codes.json').read_text(encoding='utf-8'))
-    for ch,c in glyphs.items():assert convert(b,c)==c-0x9000,(ch,c)
+    for ch,c in glyphs.items():assert c&255 and convert(b,c)==c-0x9000,(ch,c)
     # Decompressed resources differ only inside explicitly translated fields.
     changed_scripts=0
     by_resource={}

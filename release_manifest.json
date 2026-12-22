@@ -1,6 +1,6 @@
 {
-  "version": "v1.0.2",
-  "date": "2026-11-28",
+  "version": "v1.0.3",
+  "date": "2026-12-22",
   "repository": "https://github.com/snake759494/zero-one-sp-gba-korean-patch",
   "files": {
     "source": {
@@ -11,12 +11,12 @@
     "output": {
       "file": "Zero One SP (Korean).gba",
       "size": 33554432,
-      "sha256": "d6bf6132157bba024de63db97cd51d375bff492672157def0c3aa71d84d9d44e"
+      "sha256": "87569c70fa57c64d61cfd650ce022952e6f2364775f5734fac27b55b7a20cb50"
     },
     "patch": {
       "file": "Zero_One_SP_GBA_KR.xdelta",
-      "size": 1608180,
-      "sha256": "e995fa88edd5941dedda28db545d16e0c1b0f175c5fed1edbefc17fc12aed1fc"
+      "size": 1609155,
+      "sha256": "9239ebb228775067a65382d915f7284976d14f09ad504422299ece6ade02527b"
     }
   },
   "xdelta_options": [
